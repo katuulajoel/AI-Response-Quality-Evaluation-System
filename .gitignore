@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+*.egg-info/
+dist/
+*.egg
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+unit.xml
+.tox/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+.sublime-project
+.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+.directory
+
+# Environment
+venv/
+env/
+ENV/
+.env
+.venv
+
+# Models (cached sentence transformers)
+.cache/
+models/
+
+# Logs
+*.log
+
+# HackerRank specific
+.hrw/
+
+solution/
+ide_settings.yml
+question_details.yml
+scoring.yml
